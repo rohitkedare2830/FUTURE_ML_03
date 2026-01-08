@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 AI Chatbot – ML-Based Telegram Bot
 
 An AI-powered chatbot built using **Python, FastAPI, and Machine Learning (NLP)**.  
@@ -35,3 +36,6 @@ The bot is live and accessible to everyone on Telegram.
 - **ML/NLP:** scikit-learn / custom ML model
 - **Deployment:** Render
 - **Bot Platform:** Telegram Bot API
+=======
+# FUTURE_ML_03
+>>>>>>> 6ea854928f78592a08c7f950ecbb66ff1713c638
