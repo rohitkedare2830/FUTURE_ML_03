@@ -1,3 +1,11 @@
+Data/
+*.csv
+*.zip
+*.h5
+*.pkl
+__pycache__/
+
+
 .ipynb_checkpoints/
 .virtual_documents/
 __pycache__/
