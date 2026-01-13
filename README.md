@@ -51,19 +51,9 @@ Telegram User → Telegram Bot API → FastAPI Server → NLP Model → Response
 git clone https://github.com/rohitkedare2830/nlp-telegram-chatbot-service.git
 cd nlp-telegram-chatbot-service
 pip install -r requirements.txt
+ ```
 
 ---
-
-## 🛠 Tech Stack
-
-- **Language:** Python
-- **Framework:** FastAPI
-- **ML/NLP:** scikit-learn / custom ML model
-- **Deployment:** Render
-- **Bot Platform:** Telegram Bot API
-=======
-# FUTURE_ML_03
->>>>>>> 6ea854928f78592a08c7f950ecbb66ff1713c638
 
 👨‍💻 Author
 
